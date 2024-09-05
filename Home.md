@@ -3,7 +3,7 @@
 
 It remaps automatically an attribute based on its minimum and maximum values on every frame
 # Export Attribute As Txt
-![export attribute as txt](https://github.com/user-attachments/assets/af2f5c6e-188c-41f1-8b98-ae48d40f7422)
+![export attribute as txt](https://github.com/user-attachments/assets/3a6dbd92-56be-4a31-a1e9-5e8ad13f3ce6)
 
 Export the attribute's values as an array in a .txt file
 # Frustum Geometry SOP
