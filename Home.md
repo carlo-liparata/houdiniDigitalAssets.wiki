@@ -2,6 +2,10 @@
 ![attremapper](https://github.com/user-attachments/assets/6e3c4abc-a0f6-462b-b6c1-d9eba5d05037)
 
 It remaps automatically an attribute based on its minimum and maximum values on every frame
+# Export Attribute As Txt
+![export attribute as txt](https://github.com/user-attachments/assets/af2f5c6e-188c-41f1-8b98-ae48d40f7422)
+
+Export the attribute's values as an array in a .txt file
 # Frustum Geometry SOP
 ![frustum_geo](https://github.com/user-attachments/assets/7c9efe98-a47c-478a-bdbe-02dd290a46c1)
 
@@ -22,7 +26,3 @@ You must write first the Geo and Proxy USDs. Once you have written both you can 
 ![split_by_string_match](https://github.com/user-attachments/assets/e26f0d04-b234-472a-9c2a-0a0ee3db145a)
 
 This node is like a traditional Split SOP, but it splits geometry by matching the input string with an attribute.
-# Export Attribute As Txt
-![export attribute as txt](https://github.com/user-attachments/assets/af2f5c6e-188c-41f1-8b98-ae48d40f7422)
-
-Export the attribute's values as an array in a .txt file
